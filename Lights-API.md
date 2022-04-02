@@ -4,11 +4,11 @@ The Lights API is the API for controlling the color, brightness, hue, on/off sta
 * Method: `get_all_lights()`
 * Description: Lists all available lights that are accessible from the Hue Bridge
 * Example Response:
-`{<br />
-    "id": int(dev),<br />
-    "type": devs[dev]["type"],<br />
-    "manufacturer": devs[dev]["manufacturername"],<br />
-    "productName": devs[dev]["productname"],<br />
-    "modelId": devs[dev]["modelid"],<br />
-    "name": devs[dev]["name"],<br />
+`{          
+    "id": int(dev),          
+    "type": devs[dev]["type"],          
+    "manufacturer": devs[dev]["manufacturername"],          
+    "productName": devs[dev]["productname"],          
+    "modelId": devs[dev]["modelid"],          
+    "name": devs[dev]["name"],          
 }`
